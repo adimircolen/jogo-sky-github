@@ -1,0 +1,3 @@
+# requirements.txt
+
+# Este arquivo é intencionalmente deixado em branco, pois não há dependências externas necessárias para o projeto.
